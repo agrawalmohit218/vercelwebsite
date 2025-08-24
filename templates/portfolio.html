@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+
+{% block title %}Portfolio | DesignStudio{% endblock %}
+
+{% block content %}
+<h2 class="text-3xl font-bold text-gray-900 mb-8 text-center">My Portfolio</h2>
+<div class="grid gap-8 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+    <!-- Project Card 1 -->
+    <div class="bg-white rounded-lg shadow-md overflow-hidden transform hover:scale-105 hover:shadow-xl transition duration-300">
+        <img src="{{ url_for('static', filename='images/project1.jpg') }}" alt="Project 1" class="w-full h-48 object-cover">
+        <div class="p-4">
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">Brand Identity</h3>
+            <p class="text-sm text-blue-600 font-medium">Branding</p>
+        </div>
+    </div>
+
+    <!-- Project Card 2 -->
+    <div class="bg-white rounded-lg shadow-md overflow-hidden transform hover:scale-105 hover:shadow-xl transition duration-300">
+        <img src="{{ url_for('static', filename='images/project2.jpg') }}" alt="Project 2" class="w-full h-48 object-cover">
+        <div class="p-4">
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">App UI Design</h3>
+            <p class="text-sm text-blue-600 font-medium">UI/UX</p>
+        </div>
+    </div>
+
+    <!-- Project Card 3 -->
+    <div class="bg-white rounded-lg shadow-md overflow-hidden transform hover:scale-105 hover:shadow-xl transition duration-300">
+        <img src="{{ url_for('static', filename='images/project3.jpg') }}" alt="Project 3" class="w-full h-48 object-cover">
+        <div class="p-4">
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">Marketing Poster</h3>
+            <p class="text-sm text-blue-600 font-medium">Print Design</p>
+        </div>
+    </div>
+
+    <!-- Add more project cards as needed -->
+</div>
+{% endblock %}
